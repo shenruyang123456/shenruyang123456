@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 62" width="300" height="62" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">
+<title>Heatmap</title>
+<rect width="100%" height="100%" rx="14" fill="#10151d"/>
+<g transform="translate(75.1 16) scale(1.85)" color="#ffad7c" fill="#ffad7c"><rect x="0" y="0" width="3" height="3" opacity="0.3"/><rect x="4" y="0" width="3" height="3" opacity="0.3"/><rect x="8" y="0" width="3" height="3" opacity="1"/><rect x="12" y="0" width="3" height="3" opacity="0.3"/><rect x="0" y="4" width="3" height="3" opacity="0.3"/><rect x="4" y="4" width="3" height="3" opacity="0.3"/><rect x="8" y="4" width="3" height="3" opacity="1"/><rect x="12" y="4" width="3" height="3" opacity="0.3"/><rect x="0" y="8" width="3" height="3" opacity="0.3"/><rect x="4" y="8" width="3" height="3" opacity="1"/><rect x="8" y="8" width="3" height="3" opacity="1"/><rect x="12" y="8" width="3" height="3" opacity="1"/><rect x="0" y="12" width="3" height="3" opacity="1"/><rect x="4" y="12" width="3" height="3" opacity="0.3"/><rect x="8" y="12" width="3" height="3" opacity="1"/><rect x="12" y="12" width="3" height="3" opacity="1"/></g>
+<text x="121.1" y="39" fill="#ebeff4" font-size="24" font-weight="bold">Heatmap</text>
+<path d="M11 60H289" stroke="#ffad7c" stroke-width="4"/>
+</svg>
